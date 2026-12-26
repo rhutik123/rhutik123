@@ -54,9 +54,14 @@ I like having the freedom to try things, break them and figure out what went wro
 | **[EstatePilot AI](https://github.com/rhutik123/Estatepilot-AI)** | Answers real estate questions in multiple languages and points you to the exact brochure page. |
 
 <details>
-<summary>🎮 Side quest</summary>
+<summary>🧭 Side quests</summary>
 
-<p>Three in a row sounds easy. <a href="https://github.com/rhutik123/tic_tac_teo_AI">Meet my Python Tic Tac Toe opponent.</a></p>
+- [PropNexus](https://github.com/rhutik123/PropNexus)
+- [RecallBox](https://github.com/rhutik123/RecallBox)
+- [InsightLab](https://github.com/rhutik123/InsightLab)
+- [DataForge](https://github.com/rhutik123/DataForge)
+- [SignaVision-AI](https://github.com/rhutik123/SignaVision-AI)
+- [StudyBud](https://github.com/rhutik123/StudyBud)
 
 </details>
 
