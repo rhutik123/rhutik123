@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="325" height="46" viewBox="0 0 325 46" font-family="Segoe UI,Arial,sans-serif">
+<title>Side quests · 6 more projects</title>
+<style>.needle{transform-origin:25px 23px;animation:seek 5s ease-in-out infinite}@keyframes seek{0%,65%,100%{transform:rotate(35deg)}26%{transform:rotate(-30deg)}50%{transform:rotate(46deg)}}@media(prefers-reduced-motion:reduce){.needle{animation:none}}</style>
+<rect x="1" y="1" width="323" height="44" rx="13" fill="#0d303d" stroke="#48cdb1" stroke-width="2"/>
+<circle cx="25" cy="23" r="14" fill="#081c27" stroke="#64efce" stroke-width="1.6"/>
+<g class="needle"><path d="M25 11 30 23H20Z" fill="#ffad70"/><path d="M25 35 30 23H20Z" fill="#ecfaff"/></g>
+<text x="49" y="30" font-size="20" font-weight="700" fill="#f3fbff">Side quests</text>
+<rect x="171" y="9" width="144" height="28" rx="9" fill="#64efce"/>
+<text x="243" y="28.5" text-anchor="middle" font-size="15" font-weight="700" fill="#081c27">6 more projects</text>
+</svg>
