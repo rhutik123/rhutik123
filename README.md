@@ -1,8 +1,14 @@
-[![Rhutik Bhoir — Full Stack Developer. Explore my portfolio](assets/header.svg)](https://portfolio-one-black-90.vercel.app/)
+[![Rhutik Bhoir, Full Stack Developer and AI & Automation Specialist](assets/header.svg)](https://portfolio-one-black-90.vercel.app/)
 
-**Hey, I’m Rhutik 👋** I’m into PC hardware, running AI models on my own machine, and sneaking little animations into the things I build. If you catch the train in the banner, you’ve already spotted one.
+**Hey, I’m Rhutik 👋**
 
-I speak English, Hindi and Marathi. [Take a look around my portfolio ↗](https://portfolio-one-black-90.vercel.app/)
+I’m a full stack developer based in India who enjoys building things, exploring new ideas and understanding the technology behind everyday experiences.
+
+I’m into PC hardware, artificial intelligence and interactive design. I’m just as happy experimenting with a local AI model as I am getting a tiny train to glide through the city on my portfolio.
+
+I like having the freedom to try things, break them and figure out what went wrong. Some of the projects here solve problems I’ve run into. Others exist simply because I was curious enough to try.
+
+[![Explore my portfolio](assets/portfolio.svg)](https://portfolio-one-black-90.vercel.app/)
 
 ## Skills
 
