@@ -56,12 +56,14 @@ I like having the freedom to try things, break them and figure out what went wro
 <details>
 <summary>🧭 Side quests</summary>
 
-- [PropNexus](https://github.com/rhutik123/PropNexus)
-- [RecallBox](https://github.com/rhutik123/RecallBox)
-- [InsightLab](https://github.com/rhutik123/InsightLab)
-- [DataForge](https://github.com/rhutik123/DataForge)
-- [SignaVision-AI](https://github.com/rhutik123/SignaVision-AI)
-- [StudyBud](https://github.com/rhutik123/StudyBud)
+| Project | What it does |
+| --- | --- |
+| **[SignaVision AI](https://github.com/rhutik123/SignaVision-AI)** | Recognizes 43 types of traffic signs with 96.45% test accuracy and highlights the image regions behind each prediction. |
+| **[DataForge](https://github.com/rhutik123/DataForge)** | Generates up to 10 million rows of synthetic data per job, including linked tables and realistic data errors. |
+| **[PropNexus](https://github.com/rhutik123/PropNexus)** | Helps real estate teams manage leads, property bookings and payroll with role-based access. |
+| **[InsightLab](https://github.com/rhutik123/InsightLab)** | Lets you explore uploaded datasets, spot anomalies and test forecasting models. |
+| **[RecallBox](https://github.com/rhutik123/RecallBox)** | Maps connections between notes in an interactive graph and keeps earlier versions available. |
+| **[StudyBud](https://github.com/rhutik123/StudyBud)** | Brings learners together in study rooms where they can share posts and discuss topics. |
 
 </details>
 
