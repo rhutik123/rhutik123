@@ -8,7 +8,7 @@ I speak English, Hindi and Marathi. [Take a look around my portfolio ↗](https:
 
 **Languages**
 
-![Python](assets/skills/python.svg) ![JavaScript](assets/skills/javascript.svg) ![TypeScript](assets/skills/typescript.svg) ![SQL](assets/skills/sql.svg) ![C](assets/skills/c.svg)
+![Python](assets/skills/python.svg) ![JavaScript](assets/skills/javascript.svg) ![TypeScript](assets/skills/typescript.svg) ![SQL](assets/skills/sql.svg)
 
 **Frontend**
 
