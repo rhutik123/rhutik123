@@ -10,6 +10,40 @@ I like having the freedom to try things, break them and figure out what went wro
 
 [![Explore my portfolio](assets/portfolio.svg)](https://portfolio-one-black-90.vercel.app/)
 
+## Skills
+
+**Languages**
+
+![Python](assets/skills/python.svg) ![JavaScript](assets/skills/javascript.svg) ![TypeScript](assets/skills/typescript.svg) ![SQL](assets/skills/sql.svg)
+
+**Frontend**
+
+![HTML](assets/skills/html.svg) ![CSS](assets/skills/css.svg) ![React](assets/skills/react.svg) ![Vue.js](assets/skills/vue-js.svg) ![HTMX](assets/skills/htmx.svg) ![Tailwind CSS](assets/skills/tailwind-css.svg) ![Django Templates](assets/skills/django-templates.svg)
+
+**Backend**
+
+![Django](assets/skills/django.svg) ![Django REST Framework](assets/skills/django-rest-framework.svg) ![FastAPI](assets/skills/fastapi.svg) ![Node.js](assets/skills/node-js.svg) ![Django ORM](assets/skills/django-orm.svg) ![MVT](assets/skills/mvt.svg) ![Forms & ModelForms](assets/skills/forms-modelforms.svg) ![Service-layer design](assets/skills/service-layer-design.svg)
+
+**APIs & access**
+
+![REST APIs](assets/skills/rest-apis.svg) ![HTTPX](assets/skills/httpx.svg) ![OpenAPI](assets/skills/openapi.svg) ![Meta WhatsApp Cloud API](assets/skills/meta-whatsapp-cloud-api.svg) ![Authentication](assets/skills/authentication.svg) ![Role-based access](assets/skills/role-based-access.svg)
+
+**Data & background jobs**
+
+![PostgreSQL](assets/skills/postgresql.svg) ![SQLite](assets/skills/sqlite.svg) ![Data modelling](assets/skills/data-modelling.svg) ![Transactions](assets/skills/transactions.svg) ![Row locking](assets/skills/row-locking.svg) ![Redis](assets/skills/redis.svg) ![Celery](assets/skills/celery.svg) ![Async jobs](assets/skills/async-jobs.svg) ![Scheduled jobs](assets/skills/scheduled-jobs.svg)
+
+**AI & search**
+
+![Ollama](assets/skills/ollama.svg) ![LLM integration](assets/skills/llm-integration.svg) ![RAG](assets/skills/rag.svg) ![PDF ingestion](assets/skills/pdf-ingestion.svg) ![OCR](assets/skills/ocr.svg) ![Embeddings](assets/skills/embeddings.svg) ![pgvector search](assets/skills/pgvector-search.svg)
+
+**AI assistants**
+
+![LangGraph](assets/skills/langgraph.svg) ![Tool calling](assets/skills/tool-calling.svg) ![Structured outputs](assets/skills/structured-outputs.svg) ![Human approvals](assets/skills/human-approvals.svg)
+
+**Testing & tools**
+
+![pytest](assets/skills/pytest.svg) ![Django Test Framework](assets/skills/django-test-framework.svg) ![API testing](assets/skills/api-testing.svg) ![Git](assets/skills/git.svg) ![GitHub](assets/skills/github.svg) ![Docker](assets/skills/docker.svg) ![GitHub Actions](assets/skills/github-actions.svg)
+
 ## Selected projects
 
 [![CoreCraftr · pc builder](assets/projects/CoreCraftr.svg)](https://github.com/rhutik123/CoreCraftr)
@@ -44,40 +78,6 @@ Turns OpenAPI specs into repeatable tests. Each step can reuse a previous respon
 📚 **[StudyBud](https://github.com/rhutik123/StudyBud)** — Join study rooms and share posts with other learners.
 
 </details>
-
-## Skills
-
-**Languages**
-
-![Python](assets/skills/python.svg) ![JavaScript](assets/skills/javascript.svg) ![TypeScript](assets/skills/typescript.svg) ![SQL](assets/skills/sql.svg)
-
-**Frontend**
-
-![HTML](assets/skills/html.svg) ![CSS](assets/skills/css.svg) ![React](assets/skills/react.svg) ![Vue.js](assets/skills/vue-js.svg) ![HTMX](assets/skills/htmx.svg) ![Tailwind CSS](assets/skills/tailwind-css.svg) ![Django Templates](assets/skills/django-templates.svg)
-
-**Backend**
-
-![Django](assets/skills/django.svg) ![Django REST Framework](assets/skills/django-rest-framework.svg) ![FastAPI](assets/skills/fastapi.svg) ![Node.js](assets/skills/node-js.svg) ![Django ORM](assets/skills/django-orm.svg) ![MVT](assets/skills/mvt.svg) ![Forms & ModelForms](assets/skills/forms-modelforms.svg) ![Service-layer design](assets/skills/service-layer-design.svg)
-
-**APIs & access**
-
-![REST APIs](assets/skills/rest-apis.svg) ![HTTPX](assets/skills/httpx.svg) ![OpenAPI](assets/skills/openapi.svg) ![Meta WhatsApp Cloud API](assets/skills/meta-whatsapp-cloud-api.svg) ![Authentication](assets/skills/authentication.svg) ![Role-based access](assets/skills/role-based-access.svg)
-
-**Data & background jobs**
-
-![PostgreSQL](assets/skills/postgresql.svg) ![SQLite](assets/skills/sqlite.svg) ![Data modelling](assets/skills/data-modelling.svg) ![Transactions](assets/skills/transactions.svg) ![Row locking](assets/skills/row-locking.svg) ![Redis](assets/skills/redis.svg) ![Celery](assets/skills/celery.svg) ![Async jobs](assets/skills/async-jobs.svg) ![Scheduled jobs](assets/skills/scheduled-jobs.svg)
-
-**AI & search**
-
-![Ollama](assets/skills/ollama.svg) ![LLM integration](assets/skills/llm-integration.svg) ![RAG](assets/skills/rag.svg) ![PDF ingestion](assets/skills/pdf-ingestion.svg) ![OCR](assets/skills/ocr.svg) ![Embeddings](assets/skills/embeddings.svg) ![pgvector search](assets/skills/pgvector-search.svg)
-
-**AI assistants**
-
-![LangGraph](assets/skills/langgraph.svg) ![Tool calling](assets/skills/tool-calling.svg) ![Structured outputs](assets/skills/structured-outputs.svg) ![Human approvals](assets/skills/human-approvals.svg)
-
-**Testing & tools**
-
-![pytest](assets/skills/pytest.svg) ![Django Test Framework](assets/skills/django-test-framework.svg) ![API testing](assets/skills/api-testing.svg) ![Git](assets/skills/git.svg) ![GitHub](assets/skills/github.svg) ![Docker](assets/skills/docker.svg) ![GitHub Actions](assets/skills/github-actions.svg)
 
 ## GitHub activity
 
