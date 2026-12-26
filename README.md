@@ -6,18 +6,37 @@ I speak English, Hindi and Marathi. [Take a look around my portfolio ↗](https:
 
 ## Skills
 
-![Python, JavaScript, TypeScript, React, Django, FastAPI, PostgreSQL, Redis, Docker and Git](https://skillicons.dev/icons?i=python,js,ts,react,django,fastapi,postgres,redis,docker,git&theme=dark)
+**Languages**
 
-| Area | Technologies and techniques |
-| :--- | :--- |
-| **Languages** | Python, JavaScript, TypeScript, SQL, C |
-| **Frontend** | HTML, CSS, React, Vue.js, HTMX, Tailwind CSS, Django Templates |
-| **Backend** | Django, Django REST Framework (DRF), FastAPI, Node.js, Django ORM, MVT, Forms and ModelForms, service-layer design |
-| **APIs and access** | REST API development, HTTPX, OpenAPI, Meta WhatsApp Cloud API, authentication, role-based access control (RBAC) |
-| **Data and background jobs** | PostgreSQL, SQLite, relational data modelling, transactions, row locking, Redis, Celery, asynchronous and scheduled jobs |
-| **AI and search** | Ollama, LLM integration, retrieval-augmented generation (RAG), PDF ingestion, OCR, embeddings, vector search with pgvector |
-| **AI assistants** | LangGraph, tool calling, structured outputs, human-in-the-loop approvals |
-| **Testing and tools** | pytest, Django Test Framework, API testing, Git, GitHub, Docker, GitHub Actions |
+![Python](assets/skills/python.svg) ![JavaScript](assets/skills/javascript.svg) ![TypeScript](assets/skills/typescript.svg) ![SQL](assets/skills/sql.svg) ![C](assets/skills/c.svg)
+
+**Frontend**
+
+![HTML](assets/skills/html.svg) ![CSS](assets/skills/css.svg) ![React](assets/skills/react.svg) ![Vue.js](assets/skills/vue-js.svg) ![HTMX](assets/skills/htmx.svg) ![Tailwind CSS](assets/skills/tailwind-css.svg) ![Django Templates](assets/skills/django-templates.svg)
+
+**Backend**
+
+![Django](assets/skills/django.svg) ![Django REST Framework](assets/skills/django-rest-framework.svg) ![FastAPI](assets/skills/fastapi.svg) ![Node.js](assets/skills/node-js.svg) ![Django ORM](assets/skills/django-orm.svg) ![MVT](assets/skills/mvt.svg) ![Forms & ModelForms](assets/skills/forms-modelforms.svg) ![Service-layer design](assets/skills/service-layer-design.svg)
+
+**APIs & access**
+
+![REST APIs](assets/skills/rest-apis.svg) ![HTTPX](assets/skills/httpx.svg) ![OpenAPI](assets/skills/openapi.svg) ![Meta WhatsApp Cloud API](assets/skills/meta-whatsapp-cloud-api.svg) ![Authentication](assets/skills/authentication.svg) ![Role-based access](assets/skills/role-based-access.svg)
+
+**Data & background jobs**
+
+![PostgreSQL](assets/skills/postgresql.svg) ![SQLite](assets/skills/sqlite.svg) ![Data modelling](assets/skills/data-modelling.svg) ![Transactions](assets/skills/transactions.svg) ![Row locking](assets/skills/row-locking.svg) ![Redis](assets/skills/redis.svg) ![Celery](assets/skills/celery.svg) ![Async jobs](assets/skills/async-jobs.svg) ![Scheduled jobs](assets/skills/scheduled-jobs.svg)
+
+**AI & search**
+
+![Ollama](assets/skills/ollama.svg) ![LLM integration](assets/skills/llm-integration.svg) ![RAG](assets/skills/rag.svg) ![PDF ingestion](assets/skills/pdf-ingestion.svg) ![OCR](assets/skills/ocr.svg) ![Embeddings](assets/skills/embeddings.svg) ![pgvector search](assets/skills/pgvector-search.svg)
+
+**AI assistants**
+
+![LangGraph](assets/skills/langgraph.svg) ![Tool calling](assets/skills/tool-calling.svg) ![Structured outputs](assets/skills/structured-outputs.svg) ![Human approvals](assets/skills/human-approvals.svg)
+
+**Testing & tools**
+
+![pytest](assets/skills/pytest.svg) ![Django Test Framework](assets/skills/django-test-framework.svg) ![API testing](assets/skills/api-testing.svg) ![Git](assets/skills/git.svg) ![GitHub](assets/skills/github.svg) ![Docker](assets/skills/docker.svg) ![GitHub Actions](assets/skills/github-actions.svg)
 
 ## Selected projects
 

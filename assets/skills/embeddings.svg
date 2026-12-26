@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="129" height="34" viewBox="0 0 129 34">
+<title>Embeddings</title>
+<rect x=".5" y=".5" width="128" height="33" rx="9" fill="#10202c" stroke="#c7a6ff" stroke-opacity=".38"/>
+<g transform="translate(10 8) scale(.75)" fill="none" stroke="#c7a6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m10.586 5.414-5.172 5.172" />
+  <path d="m18.586 13.414-5.172 5.172" />
+  <path d="M6 12h12" />
+  <circle cx="12" cy="20" r="2" />
+  <circle cx="12" cy="4" r="2" />
+  <circle cx="20" cy="12" r="2" />
+  <circle cx="4" cy="12" r="2" />
+</g>
+<text x="36" y="22" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="14">Embeddings</text></svg>

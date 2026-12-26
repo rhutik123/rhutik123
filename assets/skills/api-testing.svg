@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="34" viewBox="0 0 118 34">
+<title>API testing</title>
+<rect x=".5" y=".5" width="117" height="33" rx="9" fill="#10202c" stroke="#8ae3d3" stroke-opacity=".38"/>
+<g transform="translate(10 8) scale(.75)" fill="none" stroke="#8ae3d3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M13 5h8" />
+  <path d="M13 12h8" />
+  <path d="M13 19h8" />
+  <path d="m3 17 2 2 4-4" />
+  <path d="m3 7 2 2 4-4" />
+</g>
+<text x="36" y="22" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="14">API testing</text></svg>

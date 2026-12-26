@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="34" viewBox="0 0 90 34">
+<title>HTMX</title>
+<rect x=".5" y=".5" width="89" height="33" rx="9" fill="#10202c" stroke="#6cd5fa" stroke-opacity=".38"/>
+<g transform="translate(10 8) scale(.75)" fill="#7cbfff"><path d="M0 13.01v-2l7.09-2.98.58 1.94-5.1 2.05 5.16 2.05-.63 1.9Zm16.37 1.03 5.18-2-5.16-2.09.65-1.88L24 10.95v2.12L17 16zm-2.85-9.98H16l-5.47 15.88H8.05Z"/></g>
+<text x="36" y="22" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="14">HTMX</text></svg>

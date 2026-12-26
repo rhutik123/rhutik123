@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="34" viewBox="0 0 152 34">
+<title>pgvector search</title>
+<rect x=".5" y=".5" width="151" height="33" rx="9" fill="#10202c" stroke="#c7a6ff" stroke-opacity=".38"/>
+<g transform="translate(10 8) scale(.75)" fill="none" stroke="#c7a6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" />
+</g>
+<text x="36" y="22" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="14">pgvector search</text></svg>

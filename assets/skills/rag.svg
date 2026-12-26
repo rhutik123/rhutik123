@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="34" viewBox="0 0 80 34">
+<title>RAG</title>
+<rect x=".5" y=".5" width="79" height="33" rx="9" fill="#10202c" stroke="#c7a6ff" stroke-opacity=".38"/>
+<g transform="translate(10 8) scale(.75)" fill="none" stroke="#c7a6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 5v16" />
+  <path d="M16 13h2" />
+  <path d="M16 9h2" />
+  <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" />
+  <path d="M6 13h2" />
+  <path d="M6 9h2" />
+</g>
+<text x="36" y="22" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="14">RAG</text></svg>
