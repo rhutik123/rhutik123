@@ -36,7 +36,7 @@ Answers buyer questions with citations to specific brochure pages. Sales staff r
 Turns OpenAPI specs into repeatable tests. Each step can reuse a previous response, and failed assertions point to the exact step.
 
 <details>
-<summary><img src="assets/side-quests.svg" width="325" align="absmiddle" alt="Side quests · 6 more projects"></summary>
+<summary><picture><img src="assets/side-quests.svg" width="325" align="absmiddle" alt="Side quests · 6 more projects"></picture></summary>
 
 <p>
 <a href="https://github.com/rhutik123/DataForge"><img width="49%" src="assets/projects/DataForge.svg" alt="DataForge · Generate up to 10 million synthetic rows per job with linked tables and realistic errors." title="Generate up to 10 million synthetic rows per job with linked tables and realistic errors."></a> <a href="https://github.com/rhutik123/HomePilot"><img width="49%" src="assets/projects/HomePilot.svg" alt="HomePilot · Keep shared bills accurate when two people record payments at the same time." title="Keep shared bills accurate when two people record payments at the same time."></a>
