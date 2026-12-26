@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="435" height="891" viewBox="0 0 435 891" font-family="Segoe UI,Arial,sans-serif" font-size="17" fill="#e0edf3">
+<title>Languages — Python, JavaScript, TypeScript, SQL. Frontend — HTML, CSS, React, Vue.js, HTMX, Tailwind CSS, Django Templates. Backend — Django, Django REST Framework, FastAPI, Node.js, Django ORM, MVT, Forms &amp; ModelForms, Service-layer design. APIs &amp; access — REST APIs, HTTPX, OpenAPI, Meta WhatsApp Cloud API, Authentication, Role-based access. Data &amp; background jobs — PostgreSQL, SQLite, Data modelling, Transactions, Row locking, Redis, Celery, Async jobs, Scheduled jobs. AI &amp; search — Ollama, LLM integration, RAG, PDF ingestion, OCR, Embeddings, pgvector search. AI assistants — LangGraph, Tool calling, Structured outputs, Human approvals. Testing &amp; tools — pytest, Django Test Framework, API testing, Git, GitHub, Docker, GitHub Actions</title>
+<defs><radialGradient id="light0" cx="95%" cy="0%" r="65%"><stop stop-color="#64efce" stop-opacity=".23"/><stop offset="1" stop-color="#64efce" stop-opacity="0"/></radialGradient>
+<radialGradient id="light1" cx="95%" cy="0%" r="65%"><stop stop-color="#8ccaff" stop-opacity=".23"/><stop offset="1" stop-color="#8ccaff" stop-opacity="0"/></radialGradient>
+<radialGradient id="light2" cx="95%" cy="0%" r="65%"><stop stop-color="#ffad70" stop-opacity=".23"/><stop offset="1" stop-color="#ffad70" stop-opacity="0"/></radialGradient>
+<radialGradient id="light3" cx="95%" cy="0%" r="65%"><stop stop-color="#ffd570" stop-opacity=".23"/><stop offset="1" stop-color="#ffd570" stop-opacity="0"/></radialGradient>
+<radialGradient id="light4" cx="95%" cy="0%" r="65%"><stop stop-color="#63e0fb" stop-opacity=".23"/><stop offset="1" stop-color="#63e0fb" stop-opacity="0"/></radialGradient>
+<radialGradient id="light5" cx="95%" cy="0%" r="65%"><stop stop-color="#bba4ff" stop-opacity=".23"/><stop offset="1" stop-color="#bba4ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="light6" cx="95%" cy="0%" r="65%"><stop stop-color="#ff9ebc" stop-opacity=".23"/><stop offset="1" stop-color="#ff9ebc" stop-opacity="0"/></radialGradient>
+<radialGradient id="light7" cx="95%" cy="0%" r="65%"><stop stop-color="#90edac" stop-opacity=".23"/><stop offset="1" stop-color="#90edac" stop-opacity="0"/></radialGradient></defs>
+<style>.slash{animation:code 2.6s ease infinite}@keyframes code{0%,100%{stroke-dashoffset:25}40%,80%{stroke-dashoffset:0}}.slash{stroke-dasharray:25}
+.panel{transform-origin:5px 14px;animation:resize 3.5s ease infinite}@keyframes resize{50%{transform:scaleX(2)}}
+.led{animation:blink 2.1s ease infinite}@keyframes blink{0%,65%,100%{opacity:.18}30%{opacity:1}}
+.packet,.back{animation:send 2.8s ease-in-out infinite alternate}.back{animation-direction:alternate-reverse;transform-origin:16px 16px}@keyframes send{to{transform:translateX(13px)}}.back{animation-name:returning}@keyframes returning{to{transform:translateX(-13px)}}
+.write{animation:save 3s ease infinite}@keyframes save{0%,100%{opacity:0}25%,80%{opacity:1}90%,100%{transform:translateY(9px)}}
+.scan{animation:find 2.4s ease-in-out infinite alternate}@keyframes find{from{transform:translateY(-6px)}to{transform:translateY(6px)}}
+.eyes{transform-origin:16px 15px;animation:look 4.5s ease-in-out infinite}@keyframes look{30%,60%{transform:translateX(3px)}75%,81%{transform:scaleY(1)}78%{transform:scaleY(.05)}}
+.check{stroke-dasharray:100;animation:pass 3.8s ease infinite}@keyframes pass{0%,12%{stroke-dashoffset:100}50%,90%{stroke-dashoffset:0;opacity:1}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g transform="translate(0 0)">
+<rect width="435" height="76" rx="12" fill="#081c27"/>
+<rect width="435" height="76" rx="12" fill="url(#light0)"/>
+<text x="16" y="30" font-size="21" font-weight="700" fill="#64efce">Languages</text>
+<g transform="translate(386 7)" stroke="#64efce" color="#64efce" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 8 2 15 9 22M23 8 30 15 23 22"/><path class="slash" d="M19 4 13 26"/></g>
+<text x="16" y="62">Python  ·  JavaScript  ·  TypeScript  ·  SQL</text>
+</g>
+<g transform="translate(0 85)">
+<rect width="435" height="98" rx="12" fill="#081c27"/>
+<rect width="435" height="98" rx="12" fill="url(#light1)"/>
+<text x="16" y="30" font-size="21" font-weight="700" fill="#8ccaff">Frontend</text>
+<g transform="translate(386 7)" stroke="#8ccaff" color="#8ccaff" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="30" height="23" rx="3"/><path d="M2 10H30"/><rect class="panel" x="5" y="14" width="11" height="9" fill="currentColor" stroke="none"/></g>
+<text x="16" y="62">HTML  ·  CSS  ·  React  ·  Vue.js  ·  HTMX</text>
+<text x="16" y="84">Tailwind CSS  ·  Django Templates</text>
+</g>
+<g transform="translate(0 192)">
+<rect width="435" height="120" rx="12" fill="#081c27"/>
+<rect width="435" height="120" rx="12" fill="url(#light2)"/>
+<text x="16" y="30" font-size="21" font-weight="700" fill="#ffad70">Backend</text>
+<g transform="translate(386 7)" stroke="#ffad70" color="#ffad70" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="28" height="7" rx="2"/><circle class="led" style="animation-delay:-0s" cx="24" cy="6.5" r="1.7" fill="currentColor" stroke="none"/><rect x="2" y="13" width="28" height="7" rx="2"/><circle class="led" style="animation-delay:-0.65s" cx="24" cy="16.5" r="1.7" fill="currentColor" stroke="none"/><rect x="2" y="23" width="28" height="7" rx="2"/><circle class="led" style="animation-delay:-1.3s" cx="24" cy="26.5" r="1.7" fill="currentColor" stroke="none"/></g>
+<text x="16" y="62">Django  ·  Django REST Framework  ·  FastAPI</text>
+<text x="16" y="84">Node.js  ·  Django ORM  ·  MVT</text>
+<text x="16" y="106">Forms &amp; ModelForms  ·  Service-layer design</text>
+</g>
+<g transform="translate(0 321)">
+<rect width="435" height="120" rx="12" fill="#081c27"/>
+<rect width="435" height="120" rx="12" fill="url(#light3)"/>
+<text x="16" y="30" font-size="21" font-weight="700" fill="#ffd570">APIs &amp; access</text>
+<g transform="translate(386 7)" stroke="#ffd570" color="#ffd570" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6V25M31 6V25M6 11H26M6 21H26" opacity=".6"/><g class="packet"><path d="M8 8 11 11 8 14"/></g><path class="back" d="M24 18 21 21 24 24"/></g>
+<text x="16" y="62">REST APIs  ·  HTTPX  ·  OpenAPI</text>
+<text x="16" y="84">Meta WhatsApp Cloud API  ·  Authentication</text>
+<text x="16" y="106">Role-based access</text>
+</g>
+<g transform="translate(0 450)">
+<rect width="435" height="120" rx="12" fill="#081c27"/>
+<rect width="435" height="120" rx="12" fill="url(#light4)"/>
+<text x="16" y="30" font-size="21" font-weight="700" fill="#63e0fb">Data &amp; background jobs</text>
+<g transform="translate(386 7)" stroke="#63e0fb" color="#63e0fb" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="16" cy="6" rx="13" ry="4"/><path d="M3 6V24Q16 32 29 24V6M3 16Q16 24 29 16"/><path class="write" d="M7 13Q16 16 25 13"/></g>
+<text x="16" y="62">PostgreSQL  ·  SQLite  ·  Data modelling</text>
+<text x="16" y="84">Transactions  ·  Row locking  ·  Redis  ·  Celery</text>
+<text x="16" y="106">Async jobs  ·  Scheduled jobs</text>
+</g>
+<g transform="translate(0 579)">
+<rect width="435" height="98" rx="12" fill="#081c27"/>
+<rect width="435" height="98" rx="12" fill="url(#light5)"/>
+<text x="16" y="30" font-size="21" font-weight="700" fill="#bba4ff">AI &amp; search</text>
+<g transform="translate(386 7)" stroke="#bba4ff" color="#bba4ff" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="13" r="10"/><path d="M21 21 30 30"/><path class="scan" d="M6 13H20"/></g>
+<text x="16" y="62">Ollama  ·  LLM integration  ·  RAG  ·  PDF ingestion</text>
+<text x="16" y="84">OCR  ·  Embeddings  ·  pgvector search</text>
+</g>
+<g transform="translate(0 686)">
+<rect width="435" height="98" rx="12" fill="#081c27"/>
+<rect width="435" height="98" rx="12" fill="url(#light6)"/>
+<text x="16" y="30" font-size="21" font-weight="700" fill="#ff9ebc">AI assistants</text>
+<g transform="translate(386 7)" stroke="#ff9ebc" color="#ff9ebc" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="8" width="28" height="19" rx="6"/><path d="M16 8V2M12 22H20"/><path class="eyes" d="M10 14V17M22 14V17" stroke-width="3"/></g>
+<text x="16" y="62">LangGraph  ·  Tool calling</text>
+<text x="16" y="84">Structured outputs  ·  Human approvals</text>
+</g>
+<g transform="translate(0 793)">
+<rect width="435" height="98" rx="12" fill="#081c27"/>
+<rect width="435" height="98" rx="12" fill="url(#light7)"/>
+<text x="16" y="30" font-size="21" font-weight="700" fill="#90edac">Testing &amp; tools</text>
+<g transform="translate(386 7)" stroke="#90edac" color="#90edac" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="26" height="26" rx="6"/><path class="check" pathLength="100" d="M9 16 14 21 24 10" stroke-width="3"/></g>
+<text x="16" y="62">pytest  ·  Django Test Framework  ·  API testing</text>
+<text x="16" y="84">Git  ·  GitHub  ·  Docker  ·  GitHub Actions</text>
+</g>
+</svg>

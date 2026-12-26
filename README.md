@@ -12,53 +12,26 @@ I like having the freedom to try things, break them and figure out what went wro
 
 ## Skills
 
-**Languages**
-
-![Python](assets/skills/python.svg) ![JavaScript](assets/skills/javascript.svg) ![TypeScript](assets/skills/typescript.svg) ![SQL](assets/skills/sql.svg)
-
-**Frontend**
-
-![HTML](assets/skills/html.svg) ![CSS](assets/skills/css.svg) ![React](assets/skills/react.svg) ![Vue.js](assets/skills/vue-js.svg) ![HTMX](assets/skills/htmx.svg) ![Tailwind CSS](assets/skills/tailwind-css.svg) ![Django Templates](assets/skills/django-templates.svg)
-
-**Backend**
-
-![Django](assets/skills/django.svg) ![Django REST Framework](assets/skills/django-rest-framework.svg) ![FastAPI](assets/skills/fastapi.svg) ![Node.js](assets/skills/node-js.svg) ![Django ORM](assets/skills/django-orm.svg) ![MVT](assets/skills/mvt.svg) ![Forms & ModelForms](assets/skills/forms-modelforms.svg) ![Service-layer design](assets/skills/service-layer-design.svg)
-
-**APIs & access**
-
-![REST APIs](assets/skills/rest-apis.svg) ![HTTPX](assets/skills/httpx.svg) ![OpenAPI](assets/skills/openapi.svg) ![Meta WhatsApp Cloud API](assets/skills/meta-whatsapp-cloud-api.svg) ![Authentication](assets/skills/authentication.svg) ![Role-based access](assets/skills/role-based-access.svg)
-
-**Data & background jobs**
-
-![PostgreSQL](assets/skills/postgresql.svg) ![SQLite](assets/skills/sqlite.svg) ![Data modelling](assets/skills/data-modelling.svg) ![Transactions](assets/skills/transactions.svg) ![Row locking](assets/skills/row-locking.svg) ![Redis](assets/skills/redis.svg) ![Celery](assets/skills/celery.svg) ![Async jobs](assets/skills/async-jobs.svg) ![Scheduled jobs](assets/skills/scheduled-jobs.svg)
-
-**AI & search**
-
-![Ollama](assets/skills/ollama.svg) ![LLM integration](assets/skills/llm-integration.svg) ![RAG](assets/skills/rag.svg) ![PDF ingestion](assets/skills/pdf-ingestion.svg) ![OCR](assets/skills/ocr.svg) ![Embeddings](assets/skills/embeddings.svg) ![pgvector search](assets/skills/pgvector-search.svg)
-
-**AI assistants**
-
-![LangGraph](assets/skills/langgraph.svg) ![Tool calling](assets/skills/tool-calling.svg) ![Structured outputs](assets/skills/structured-outputs.svg) ![Human approvals](assets/skills/human-approvals.svg)
-
-**Testing & tools**
-
-![pytest](assets/skills/pytest.svg) ![Django Test Framework](assets/skills/django-test-framework.svg) ![API testing](assets/skills/api-testing.svg) ![Git](assets/skills/git.svg) ![GitHub](assets/skills/github.svg) ![Docker](assets/skills/docker.svg) ![GitHub Actions](assets/skills/github-actions.svg)
+<picture>
+  <source media="(max-width: 650px)" srcset="assets/skills/stack-mobile.svg">
+  <img width="100%" src="assets/skills/stack.svg" alt="Languages — Python, JavaScript, TypeScript, SQL. Frontend — HTML, CSS, React, Vue.js, HTMX, Tailwind CSS, Django Templates. Backend — Django, Django REST Framework, FastAPI, Node.js, Django ORM, MVT, Forms &amp; ModelForms, Service-layer design. APIs &amp; access — REST APIs, HTTPX, OpenAPI, Meta WhatsApp Cloud API, Authentication, Role-based access. Data &amp; background jobs — PostgreSQL, SQLite, Data modelling, Transactions, Row locking, Redis, Celery, Async jobs, Scheduled jobs. AI &amp; search — Ollama, LLM integration, RAG, PDF ingestion, OCR, Embeddings, pgvector search. AI assistants — LangGraph, Tool calling, Structured outputs, Human approvals. Testing &amp; tools — pytest, Django Test Framework, API testing, Git, GitHub, Docker, GitHub Actions">
+</picture>
 
 ## Selected projects
 
-[![CoreCraftr · pc builder](assets/projects/CoreCraftr.svg)](https://github.com/rhutik123/CoreCraftr)
+<a href="https://github.com/rhutik123/CoreCraftr"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/CoreCraftr.svg"><img src="assets/projects/CoreCraftr-loop.gif" alt="CoreCraftr · pc builder"></picture></a>
 
 Checks whether your graphics card fits the case, matches CPUs to sockets and flags missing specs. [Try the live builder ↗](https://corecraftr-frontend.vercel.app/)
 
-[![SignaVision AI · computer vision](assets/projects/SignaVision-AI.svg)](https://github.com/rhutik123/SignaVision-AI)
+<a href="https://github.com/rhutik123/SignaVision-AI"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/SignaVision-AI.svg"><img src="assets/projects/SignaVision-AI-loop.gif" alt="SignaVision AI · computer vision"></picture></a>
 
 Classifies 43 types of traffic signs with **96.45% test accuracy**. Heatmaps show which parts of each image influenced the prediction.
 
-[![EstatePilot AI · local ai](assets/projects/Estatepilot-AI.svg)](https://github.com/rhutik123/Estatepilot-AI)
+<a href="https://github.com/rhutik123/Estatepilot-AI"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/Estatepilot-AI.svg"><img src="assets/projects/Estatepilot-AI-loop.gif" alt="EstatePilot AI · local ai"></picture></a>
 
 Answers buyer questions with citations to specific brochure pages. Sales staff review proposed CRM changes before they take effect.
 
-[![TestPilot · api automation](assets/projects/TestPilot.svg)](https://github.com/rhutik123/TestPilot)
+<a href="https://github.com/rhutik123/TestPilot"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/TestPilot.svg"><img src="assets/projects/TestPilot-loop.gif" alt="TestPilot · api automation"></picture></a>
 
 Turns OpenAPI specs into repeatable tests. Each step can reuse a previous response, and failed assertions point to the exact step.
 
