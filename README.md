@@ -65,17 +65,17 @@ Turns OpenAPI specs into repeatable tests. Each step can reuse a previous respon
 <details>
 <summary>🧭 <strong>Side quests</strong> · 6 more projects</summary>
 
-🗃️ **[DataForge](https://github.com/rhutik123/DataForge)** — Generate up to 10 million synthetic rows per job with linked tables and realistic errors.
+<p>
+<a href="https://github.com/rhutik123/DataForge"><img width="49%" src="assets/projects/DataForge.svg" alt="DataForge · Generate up to 10 million synthetic rows per job with linked tables and realistic errors." title="Generate up to 10 million synthetic rows per job with linked tables and realistic errors."></a> <a href="https://github.com/rhutik123/HomePilot"><img width="49%" src="assets/projects/HomePilot.svg" alt="HomePilot · Keep shared bills accurate when two people record payments at the same time." title="Keep shared bills accurate when two people record payments at the same time."></a>
+</p>
 
-🏠 **[HomePilot](https://github.com/rhutik123/HomePilot)** — Keep shared bills accurate when two people record payments at the same time.
+<p>
+<a href="https://github.com/rhutik123/InsightLab"><img width="49%" src="assets/projects/InsightLab.svg" alt="InsightLab · Explore datasets, spot anomalies and test forecasting models." title="Explore datasets, spot anomalies and test forecasting models."></a> <a href="https://github.com/rhutik123/PropNexus"><img width="49%" src="assets/projects/PropNexus.svg" alt="PropNexus · Manage real estate leads, bookings and payroll with role-based access." title="Manage real estate leads, bookings and payroll with role-based access."></a>
+</p>
 
-📊 **[InsightLab](https://github.com/rhutik123/InsightLab)** — Explore datasets, spot anomalies and test forecasting models.
-
-🏢 **[PropNexus](https://github.com/rhutik123/PropNexus)** — Manage real estate leads, bookings and payroll with role-based access.
-
-🧠 **[RecallBox](https://github.com/rhutik123/RecallBox)** — Explore linked notes in an interactive graph and revisit earlier versions.
-
-📚 **[StudyBud](https://github.com/rhutik123/StudyBud)** — Join study rooms and share posts with other learners.
+<p>
+<a href="https://github.com/rhutik123/RecallBox"><img width="49%" src="assets/projects/RecallBox.svg" alt="RecallBox · Explore linked notes in an interactive graph and revisit earlier versions." title="Explore linked notes in an interactive graph and revisit earlier versions."></a> <a href="https://github.com/rhutik123/StudyBud"><img width="49%" src="assets/projects/StudyBud.svg" alt="StudyBud · Join study rooms and share posts with other learners." title="Join study rooms and share posts with other learners."></a>
+</p>
 
 </details>
 

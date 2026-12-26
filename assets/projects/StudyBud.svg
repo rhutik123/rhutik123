@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="112" viewBox="0 0 430 112" font-family="Segoe UI,Arial,sans-serif">
+<title>StudyBud · Study rooms &amp; discussions</title>
+<defs>
+<radialGradient id="glow" cx="82%" cy="50%" r="54%">
+<stop stop-color="#ff9ebc" stop-opacity=".32"/>
+<stop offset="1" stop-color="#ff9ebc" stop-opacity="0"/>
+</radialGradient>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1" fill="#ff9ebc" opacity=".35"/></pattern>
+</defs>
+<style>
+.dot{animation:type 4s ease infinite}@keyframes type{0%,25%,100%{transform:translateY(0)}13%{transform:translateY(-7px)}}.reply{animation:reply 4s ease infinite}@keyframes reply{0%,39%,100%{opacity:0;transform:translateY(6px)}54%,90%{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+<rect width="430" height="112" rx="14" fill="#081c27"/>
+<rect width="430" height="112" rx="14" fill="url(#glow)"/>
+<rect x="255" y="6" width="162" height="100" fill="url(#dots)"/>
+<text x="20" y="52" fill="#f3fbff" font-size="34" font-weight="700">StudyBud</text>
+<text x="21" y="82" fill="#ff9ebc" font-size="19" font-weight="600">Study rooms &amp; discussions</text>
+<g stroke="#ff9ebc" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M397 30l14 -14m-13 0h13v13" stroke-width="2"/>
+<g transform="translate(273 6)"><path d="M14 13H76Q83 13 83 21V42Q83 49 76 49H37L23 60V49H14Q7 49 7 42V21Q7 13 14 13Z" fill="#132737"/>
+<circle class="dot" style="animation-delay:0s" cx="28" cy="32" r="3" fill="#ff9ebc"/>
+<circle class="dot" style="animation-delay:0.2s" cx="44" cy="32" r="3" fill="#ff9ebc"/>
+<circle class="dot" style="animation-delay:0.4s" cx="60" cy="32" r="3" fill="#ff9ebc"/>
+<g class="reply"><path d="M51 45H101Q108 45 108 52V74Q108 81 101 81H94V91L79 81H51Q44 81 44 74V52Q44 45 51 45Z" fill="#ff9ebc"/><path d="M56 58H95M56 68H81" stroke="#142536"/></g></g>
+</g>
+</svg>

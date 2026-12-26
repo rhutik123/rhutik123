@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="112" viewBox="0 0 430 112" font-family="Segoe UI,Arial,sans-serif">
+<title>InsightLab · Analytics &amp; forecasting</title>
+<defs>
+<radialGradient id="glow" cx="82%" cy="50%" r="54%">
+<stop stop-color="#8ccaff" stop-opacity=".32"/>
+<stop offset="1" stop-color="#8ccaff" stop-opacity="0"/>
+</radialGradient>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1" fill="#8ccaff" opacity=".35"/></pattern>
+</defs>
+<style>
+.bar{transform-origin:0 80px;animation:grow 4.5s ease infinite}@keyframes grow{0%,100%{transform:scaleY(.15)}35%,88%{transform:scaleY(1)}}.trend{stroke-dasharray:100;animation:plot 4.5s ease infinite}@keyframes plot{0%,28%,100%{stroke-dashoffset:100}65%,88%{stroke-dashoffset:0}}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+<rect width="430" height="112" rx="14" fill="#081c27"/>
+<rect width="430" height="112" rx="14" fill="url(#glow)"/>
+<rect x="255" y="6" width="162" height="100" fill="url(#dots)"/>
+<text x="20" y="52" fill="#f3fbff" font-size="34" font-weight="700">InsightLab</text>
+<text x="21" y="82" fill="#8ccaff" font-size="19" font-weight="600">Analytics &amp; forecasting</text>
+<g stroke="#8ccaff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M397 30l14 -14m-13 0h13v13" stroke-width="2"/>
+<g transform="translate(273 6)"><path d="M10 86H108"/>
+<rect class="bar" x="15" y="62" width="11" height="18" rx="2" fill="#8ccaff" opacity=".48" stroke="none"/>
+<rect class="bar" x="33" y="46" width="11" height="34" rx="2" fill="#8ccaff" opacity=".48" stroke="none"/>
+<rect class="bar" x="51" y="56" width="11" height="24" rx="2" fill="#8ccaff" opacity=".48" stroke="none"/>
+<rect class="bar" x="69" y="35" width="11" height="45" rx="2" fill="#8ccaff" opacity=".48" stroke="none"/>
+<rect class="bar" x="87" y="23" width="11" height="57" rx="2" fill="#8ccaff" opacity=".48" stroke="none"/>
+<path class="trend" pathLength="100" d="M14 52 38 32 57 42 97 10M83 10H97V24" stroke-width="4"/></g>
+</g>
+</svg>

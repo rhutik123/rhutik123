@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="112" viewBox="0 0 430 112" font-family="Segoe UI,Arial,sans-serif">
+<title>RecallBox · Linked notes &amp; history</title>
+<defs>
+<radialGradient id="glow" cx="82%" cy="50%" r="54%">
+<stop stop-color="#bba4ff" stop-opacity=".32"/>
+<stop offset="1" stop-color="#bba4ff" stop-opacity="0"/>
+</radialGradient>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1" fill="#bba4ff" opacity=".35"/></pattern>
+</defs>
+<style>
+.links{stroke-width:4;stroke-dasharray:22 78;animation:connect 5s linear infinite}@keyframes connect{to{stroke-dashoffset:-100}}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+<rect width="430" height="112" rx="14" fill="#081c27"/>
+<rect width="430" height="112" rx="14" fill="url(#glow)"/>
+<rect x="255" y="6" width="162" height="100" fill="url(#dots)"/>
+<text x="20" y="52" fill="#f3fbff" font-size="34" font-weight="700">RecallBox</text>
+<text x="21" y="82" fill="#bba4ff" font-size="19" font-weight="600">Linked notes &amp; history</text>
+<g stroke="#bba4ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M397 30l14 -14m-13 0h13v13" stroke-width="2"/>
+<g transform="translate(273 6)"><path d="M19 33 55 51 70 14 98 43 55 51 89 81 35 86 55 51" opacity=".5"/>
+<path class="links" d="M19 33 55 51 70 14 98 43 55 51 89 81 35 86 55 51" pathLength="100"/>
+<circle cx="19" cy="33" r="7" fill="#192641"/>
+<circle cx="70" cy="14" r="7" fill="#192641"/>
+<circle cx="98" cy="43" r="7" fill="#192641"/>
+<circle cx="89" cy="81" r="7" fill="#192641"/>
+<circle cx="35" cy="86" r="7" fill="#192641"/>
+<circle cx="55" cy="51" r="11" fill="#bba4ff"/></g>
+</g>
+</svg>
