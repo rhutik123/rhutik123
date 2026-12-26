@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="128" viewBox="0 0 880 128" font-family="Segoe UI,Arial,sans-serif">
+<title>TestPilot · API AUTOMATION</title>
+<defs><radialGradient id="g" cx="80%" cy="50%" r="55%"><stop stop-color="#ffd570" stop-opacity=".36"/><stop offset="1" stop-color="#ffd570" stop-opacity="0"/></radialGradient><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.3" fill="#ffd570" opacity=".42"/></pattern></defs>
+<rect width="880" height="128" rx="16" fill="#081c27"/><rect width="880" height="128" rx="16" fill="url(#g)"/><rect x="460" y="8" width="400" height="112" fill="url(#dots)"/>
+<text x="32" y="41" font-size="21" letter-spacing="3" font-weight="bold" fill="#ffd570">API AUTOMATION</text>
+<text x="30" y="98" font-size="52" font-weight="bold" fill="#f3fbff">TestPilot</text>
+<g fill="none" stroke="#ffd570" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M817 80 849 48M820 48H849V77" stroke-width="4"/><g transform="translate(575 0)"><rect x="13" y="14" width="174" height="100" rx="10" fill="#102331"/><path d="M13 36H187M26 25H29M38 25H41M50 25H53"/><path d="M30 53l5 5 9 -10M58 53h79" stroke-width="4"/><circle cx="164" cy="53" r="4" fill="#ffd570"/><path d="M30 75l5 5 9 -10M58 75h51" stroke-width="4"/><circle cx="164" cy="75" r="4" fill="#ffd570"/><path d="M30 97l5 5 9 -10M58 97h69" stroke-width="4"/><circle cx="164" cy="97" r="4" fill="#ffd570"/></g></g></svg>
